@@ -172,6 +172,47 @@ html, body, [class*="css"] {
 hr {
     border-color: #E5EBF2;
 }
+/* Text and input visibility fixes */
+
+.stApp,
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp div {
+    color: #24364B;
+}
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 9px !important;
+}
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: #8492A6 !important;
+    -webkit-text-fill-color: #8492A6 !important;
+    opacity: 1 !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border: 1px solid #087E75 !important;
+    box-shadow: 0 0 0 2px rgba(8,126,117,0.12) !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: #F5F8FC;
+}
 
 </style>
 """, unsafe_allow_html=True)
